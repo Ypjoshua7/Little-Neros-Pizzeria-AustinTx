@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Little Nero's Pizzeria | Austin, Texas</title>
+  <meta name="description" content="Little Nero's Pizzeria brings handmade, neighborhood pizza to Austin, Texas.">
+  <link rel="icon" href="favicon/littleneros-logo.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-checker" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo-link" href="#" aria-label="Little Nero's Pizzeria home">
+      <img src="images/neros-logo.png" alt="Little Nero's Pizzeria" class="logo">
+      <span class="brand">Little Nero's Pizzeria</span>
+    </a>
+
+    <button class="mobile-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#about">Our Story</a>
+      <a href="#location">Locations</a>
+      <a href="#contact">Contact</a>
+      <button class="nav-order orderBtn" type="button">Order Online <span aria-hidden="true">▰</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Fresh from Austin</p>
+        <h1>Hot Pizza.<br><em>Made with Heart.</em></h1>
+        <div class="red-line"></div>
+        <p class="hero-description">Fresh ingredients. Classic recipes.<br>Right to your door.</p>
+        <button class="primary-button orderBtn" type="button">Order Online <span aria-hidden="true">▰</span></button>
+      </div>
+      <div class="hero-pizza" role="img" aria-label="Fresh pepperoni pizza"></div>
+    </section>
+
+    <div class="delivery-banner">
+      <img src="images/delivery-truck-icon-png-image.png" alt="" class="delivery-truck">
+      <strong>Hot and fresh. Delivered to your door.</strong>
+      <span class="mini-checkers" aria-hidden="true"></span>
+    </div>
+
+    <section id="menu" class="menu-section">
+      <div class="section-title">
+        <span></span>
+        <h2>Our Pizzas</h2>
+        <span></span>
+      </div>
+
+      <div class="pizza-grid">
+        <article class="pizza-card reveal">
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=85" alt="Classic cheese pizza">
+          <h3>Classic Cheese</h3>
+        </article>
+        <article class="pizza-card reveal">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85" alt="Pepperoni pizza">
+          <h3>Pepperoni</h3>
+        </article>
+        <article class="pizza-card reveal">
+          <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=800&q=85" alt="Vegetable pizza">
+          <h3>Veggie</h3>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-copy">
+        <h2>A Neighborhood<br>Favorite</h2>
+        <div class="red-line"></div>
+        <p>Little Nero's Pizzeria was inspired by a beloved Christmas movie and Joshua Austin's childhood tradition of movie night with dad, sharing pizza. What began as a fictional favorite is now Joshua's personal mission: to bring the very best pizza experience to life.</p>
+        <p>Built on deeply researched recipes and a commitment to quality, our pizzeria is for family, friends, neighbors, and anyone who believes great pizza makes great memories.</p>
+      </div>
+      <img class="mascot-logo" src="images/Pizza-man-reef-png.png" alt="Little Nero's Pizzeria mascot logo">
+      <aside id="location" class="visit-card">
+        <h2>Visit Us</h2>
+        <div class="info-row">
+          <span class="pin" aria-hidden="true"></span>
+          <div><strong>Our Address</strong><address>4305 Acropolis Court, Apt. D<br>Austin, TX 78759</address></div>
+        </div>
+        <div class="info-row">
+          <span class="clock" aria-hidden="true"></span>
+          <div><strong>Hours</strong><p>Mon - Sun: 11AM - 9PM</p></div>
+        </div>
+        <div class="info-row">
+          <span class="phone" aria-hidden="true">☎</span>
+          <div><strong>Call Us</strong><a href="tel:+19567922971">956-792-2971</a></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="vision-section">
+      <p>One community at a time.</p>
+      <h2>Join the Dream</h2>
+      <p>Help Joshua Austin turn Little Nero's Pizzeria into a worldwide tradition—sharing great pizza and Christmas memories all year round.</p>
+      <a class="support-button" href="tel:+19567922971">Support Little Nero's</a>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-brand">
+      <img src="images/neros-logo.png" alt="" class="footer-logo">
+      <div>
+        <h2>Little Nero's Pizzeria</h2>
+        <p>Good Pizza. Good People.</p>
+      </div>
+    </div>
+    <div class="footer-details">
+      <a href="tel:+19567922971">956-792-2971</a>
+      <address>4305 Acropolis Court, Apt. D<br>Austin, TX 78759</address>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
+    <div class="modal-content">
+      <button id="close" type="button" aria-label="Close">&times;</button>
+      <h2 id="order-title">Start Your Order</h2>
+      <form>
+        <label>Your Name<input type="text" name="name" autocomplete="name"></label>
+        <label>Delivery Address<input type="text" name="address" autocomplete="street-address"></label>
+        <label>Phone Number<input type="tel" name="phone" autocomplete="tel"></label>
+        <button type="submit" class="primary-button">Continue</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
